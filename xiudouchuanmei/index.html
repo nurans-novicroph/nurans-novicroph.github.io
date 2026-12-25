@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>庥豆传媒秦可欣_秦可欣作品与动态_庥豆传媒原创品牌</title>
+<meta name="description" content="庥豆传媒秦可欣官方品牌页，汇聚秦可欣签约经历、代表作品、观众评价与最新动态，呈现原创短剧团队的成长脉络与内容品质。">
+<meta name="keywords" content="庥豆传媒秦可欣,秦可欣作品,庥豆传媒原创,秦可欣动态">
+<meta name="author" content="庥豆传媒">
+<meta property="og:title" content="庥豆传媒秦可欣_秦可欣作品与动态_庥豆传媒原创品牌">
+<meta property="og:description" content="庥豆传媒秦可欣官方品牌页，呈现秦可欣签约历程、代表作品与最新动态。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2c6e6a;
+  --brand-deep:#1b4a47;
+  --brand-soft:#7fb8b3;
+  --accent:#d98b5f;
+  --ink:#1f2a2e;
+  --ink-soft:#4c5c62;
+  --line:#dfe7e8;
+  --bg:#f5f8f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,42,46,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,248,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:clamp(1.05rem,2.4vw,1.35rem);font-weight:800;letter-spacing:.5px;color:var(--brand-deep)}
+.logo span{color:var(--accent)}
+.nav{display:flex;gap:.2rem;align-items:center}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);font-weight:500;
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:#fff;text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#eaf3f2 0%,#f7f3ee 100%);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2rem,5vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.tag{display:inline-block;background:var(--brand-soft);color:#0f3230;font-size:.8rem;padding:.25rem .8rem;border-radius:999px;font-weight:600;margin-bottom:.9rem}
+h1{font-size:clamp(1.7rem,4.4vw,2.6rem);line-height:1.3;margin:0 0 1rem;color:var(--brand-deep);letter-spacing:.5px}
+.hero p{color:var(--ink-soft);margin:0 0 1.4rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .25s,background .25s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--brand-soft)}
+.btn-ghost:hover{background:var(--brand-soft);color:#fff;transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1rem;background:#fff;border-radius:12px;padding:.6rem 1rem;
+  box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-soft)
+}
+.hero-badge b{display:block;color:var(--brand-deep);font-size:1.15rem}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.sec-head{margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.85rem);color:var(--brand-deep);margin:0 0 .5rem}
+.sec-head p{color:var(--ink-soft);margin:0;max-width:46em}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .22s;
+}
+.chip:hover{border-color:var(--brand-soft);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);font-size:.9rem;
+  min-width:12rem;background:#fff;color:var(--ink)
+}
+.search-box input:focus{border-color:var(--brand-soft);outline:none;box-shadow:0 0 0 3px rgba(127,184,179,.3)}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1.3rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--brand-deep)}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.meta{font-size:.8rem;color:#6f8085;display:flex;gap:.6rem;flex-wrap:wrap}
+.tagline{display:inline-block;font-size:.75rem;background:#e6f1f0;color:var(--brand-deep);padding:.15rem .6rem;border-radius:6px}
+.card-actions{display:flex;gap:.6rem;align-items:center;margin-top:auto;padding-top:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-soft);transition:all .2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn.liked{background:#fdeee5;border-color:var(--accent);color:#b25f2c;font-weight:600}
+.icon-btn.saved{background:#e6f1f0;border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.5rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem;text-align:center}
+.stat b{display:block;font-size:1.4rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--brand-soft);padding-left:1.4rem}
+.timeline li{position:relative;padding-bottom:1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.75rem;top:.5rem;width:.75rem;height:.75rem;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px #fff
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand-deep)}
+.timeline time{font-size:.8rem;color:#6f8085}
+.timeline p{margin:.3rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;
+  color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f0f6f5}
+.faq-a{display:none;padding:0 1.2rem 1rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-q span{transition:transform .25s;color:var(--accent);font-size:1.2rem;font-weight:400}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#eaf3f2;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);text-align:center
+}
+.cta h2{color:#fff;margin:0 0 .7rem;font-size:clamp(1.3rem,3vw,1.8rem)}
+.cta p{max-width:38em;margin:0 auto 1.4rem;color:#d3e6e4}
+.cta .btn-primary{background:var(--accent)}
+.cta .btn-primary:hover{background:#c2743f}
+
+/* footer */
+.site-footer{background:#1b2a2d;color:#a9bcbf;margin-top:2rem;padding:2.4rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#e8f1f0;margin:0 0 .7rem;font-size:.98rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#a9bcbf}
+.site-footer a:hover{color:#fff}
+.copy{border-top:1px solid #2c4044;margin-top:1.6rem;padding-top:1rem;text-align:center;font-size:.82rem;color:#7f9497}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:#1b2a2d;color:#eaf3f2;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem;gap:.2rem;display:none;box-shadow:var(--shadow)
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem 1rem;border-radius:8px}
+  .nav-toggle{display:inline-block}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .stat-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"庥豆传媒",
+  "alternateName":"庥豆传媒秦可欣",
+  "url":"https://www.xiudou-media.example/",
+  "description":"庥豆传媒以原创短剧与人物内容为核心，秦可欣为品牌签约创作者。",
+  "member":{
+    "@type":"Person",
+    "name":"秦可欣",
+    "jobTitle":"签约创作者"
+  },
+  "foundingDate":"2019-04"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"庥豆传媒秦可欣",
+  "url":"https://www.xiudou-media.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xiudou-media.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">庥豆传媒<span>·</span>秦可欣</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#works">代表作品</a>
+      <a href="#about">人物档案</a>
+      <a href="#timeline">成长轨迹</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">品牌合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">庥豆传媒原创品牌</span>
+        <h1>庥豆传媒秦可欣：把生活质感演成故事</h1>
+        <p>庥豆传媒秦可欣是品牌自主研发体系中成长起来的签约创作者。从2021年的第一支短片到如今的系列短剧，她用克制而细腻的表演，让平凡日常拥有了可被记住的情绪重量。这一页记录她的作品、她的态度，以及庥豆传媒内容团队的创作方法。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品</a>
+          <a class="btn btn-ghost" href="#about">人物档案</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="庥豆传媒秦可欣系列短片拍摄现场的光影与镜头" loading="lazy">
+        <figcaption class="hero-badge"><b>7 部</b>庥豆传媒秦可欣主演作品</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>代表作品与内容剪辑</h2>
+        <p>以下内容均由庥豆传媒原创出品，秦可欣担任主演或联合主演。可按类型筛选，也可通过搜索框快速定位你关心的那一条。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="urban">都市情感</button>
+        <button class="chip" data-filter="youth">青春校园</button>
+        <button class="chip" data-filter="doc">纪实访谈</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索作品关键词…" aria-label="搜索作品">
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="urban" data-keywords="晚风 地铁 都市 情感">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="庥豆传媒秦可欣都市情感短片晚风地铁站剧照" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">都市情感</span>
+            <h3>《晚风有约》</h3>
+            <p>秦可欣饰演一名在城市夜班地铁上反复遇见陌生人的上班族，24分钟的篇幅里完成了一次关于告别的温和练习。</p>
+            <div class="meta"><span>2024 · 导演林叙</span><span>24 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="1268">♡ <span>1268</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="youth" data-keywords="校园 雨 青春 排练">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=70" alt="庥豆传媒秦可欣青春校园短剧雨夜排练场景" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">青春校园</span>
+            <h3>《雨停之前》</h3>
+            <p>以一场持续三天的雨为引，讲述排练厅里两个年轻人对理想的分歧。秦可欣在与搭档的对手戏中保留了大量即兴细节。</p>
+            <div class="meta"><span>2023 · 导演陈昭</span><span>31 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="943">♡ <span>943</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keywords="访谈 幕后 纪实 创作">
+          <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=700&q=70" alt="庥豆传媒秦可欣纪实访谈栏目幕后对话画面" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">纪实访谈</span>
+            <h3>《镜头之外》</h3>
+            <p>秦可欣首次以对谈身份出现，谈表演方法、谈情绪管理，也谈庥豆传媒秦可欣这个标签给她带来的压力与动力。</p>
+            <div class="meta"><span>2025 · 栏目组</span><span>42 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="1567">♡ <span>1567</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="urban" data-keywords="旧书 书店 情感 都市">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=70" alt="庥豆传媒秦可欣主演都市短片旧书店里的影像资料" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">都市情感</span>
+            <h3>《旧书与你》</h3>
+            <p>秦可欣通过整理旧书柜、辨认纸条笔迹的过程，串联起一段跨越十年的城市故事，剧本节奏被评价为"耐看"。</p>
+            <div class="meta"><span>2025 · 导演林叙</span><span>19 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="812">♡ <span>812</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="youth" data-keywords="毕业 操场 青春 告别">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=70" alt="庥豆传媒秦可欣青春题材短片操场告别长镜头" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">青春校园</span>
+            <h3>《最后一课》</h3>
+            <p>以一次没有彩排的操场长镜头开始，秦可欣在片场要求连拍六条，最终保留了最松弛却最难忘的那一条。</p>
+            <div class="meta"><span>2026 · 导演陈昭</span><span>27 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="531">♡ <span>531</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc" data-keywords="探班 访谈 幕后 纪实">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=700&q=70" alt="庥豆传媒秦可欣拍摄现场探班纪实影像" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">纪实访谈</span>
+            <h3>《一日剧组》</h3>
+            <p>完整记录秦可欣普通的一天：早晨读本、中午改词、下午拍摄。她的准备方式一直是庥豆传媒秦可欣系列的基础。</p>
+            <div class="meta"><span>2026 · 栏目组</span><span>35 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="704">♡ <span>704</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" style="display:none;color:var(--ink-soft);text-align:center;padding:1.6rem 0">没有找到匹配的作品，试试更换关键词。</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>人物档案：秦可欣</h2>
+        <p>一个不太爱被定义、但很认真对待镜头的人。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>秦可欣加入庥豆传媒之前，做过舞台朗诵和短纪录片旁白。她擅长用极小的表情变化完成情绪转折，因此在庥豆传媒的短剧体系里，她常被安排承担那些"台词不多但需要撑住全场"的角色。对待拍摄，她有一套自己的习惯：提前一周把分镜看三遍，进组第三天开始做减法，删掉所有不必要的回应。</p>
+          <p>在观众评价里，"庥豆传媒秦可欣"经常与"真实"一词并列出现。她自己却说，真实不是无设计，而是把设计藏好。她不追求密集的反转，更在意人物行为是否自洽，也让庥豆传媒秦可欣成为观众愿意持续关注的理由。</p>
+          <div class="stat-row">
+            <div class="stat"><b>2021</b><span>首次出镜年份</span></div>
+            <div class="stat"><b>7</b><span>主演短片数量</span></div>
+            <div class="stat"><b>4</b><span>合作导演</span></div>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="庥豆传媒秦可欣人物档案摄影与环境细节" loading="lazy">
+          <figcaption style="font-size:.82rem;color:#6f8085;margin-top:.5rem">庥豆传媒秦可欣系列影像收录</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>成长轨迹与品牌动态</h2>
+        <p>从一张试镜表到一组稳定的作品序列，时间线记录每一步。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2021-03">2021 年 3 月</time>
+          <h3>首次走进庥豆传媒试镜间</h3>
+          <p>凭一段两分钟独白获得短片《夜班》的客串角色，这是庥豆传媒秦可欣名字第一次出现在片尾字幕。</p>
+        </li>
+        <li>
+          <time datetime="2022-08">2022 年 8 月</time>
+          <h3>签约成为品牌正式创作者</h3>
+          <p>庥豆传媒为她组建固定拍摄小组，从选角阶段起参与剧本讨论，开始尝试更完整的人物弧线。</p>
+        </li>
+        <li>
+          <time datetime="2024-06">2024 年 6 月</time>
+          <h3>《晚风有约》上线，口碑扩散</h3>
+          <p>该片在多个短片展映单元获得推荐，观众留言中反复提到秦可欣细腻的沉默表演。</p>
+        </li>
+        <li>
+          <time datetime="2025-11">2025 年 11 月</time>
+          <h3>推出个人纪实栏目《镜头之外》</h3>
+          <p>庥豆传媒秦可欣首次以对谈者身份出现，公开了她的表演笔记与情绪管理方法。</p>
+        </li>
+        <li>
+          <time datetime="2026-10">2026 年 10 月</time>
+          <h3>新作《最后一课》进入后期</h3>
+          <p>拍摄于夏末的校园场景，全片保留大量环境声，预计将在品牌年度展映中率先与观众见面。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>关于庥豆传媒秦可欣最常被问到的几个问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">庥豆传媒秦可欣的作品可以在哪里观看？<span>+</span></button>
+          <div class="faq-a">目前全部原创短片都在庥豆传媒官方渠道发布，按系列归档；纪实访谈栏目则单独成辑，便于按主题查找。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">秦可欣会参与剧本创作吗？<span>+</span></button>
+          <div class="faq-a">会。从2022年签约后，她在每个项目的前期都参与人物小传的撰写，尤其擅长为角色补全未被写出的生活细节。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">庥豆传媒的内容风格有什么特点？<span>+</span></button>
+          <div class="faq-a">我们偏好低冲突、高细节的叙事，强调人物状态而非情节密度；摄影上多用自然光与固定机位，保留生活的呼吸感。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">品牌是否接受外部创作者投稿？<span>+</span></button>
+          <div class="faq-a">接受。投稿入口长期开放，提交短片或剧本概要即可，内容团队会在两周内给出反馈，优秀项目可进入孵化流程。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>与庥豆传媒秦可欣一起，拍下一个日常</h2>
+        <p>无论是投稿剧本、发起合作，还是仅仅想聊聊你对某部短片的看法，我们都欢迎你的来信。庥豆传媒秦可欣的内容序列，始终为认真表达的人留位置。</p>
+        <button class="btn btn-primary" id="copyBtn">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>庥豆传媒</h4>
+        <p>以原创短剧与人物纪实为核心的内容品牌，持续记录普通情绪里的不普通。庥豆传媒秦可欣是品牌签约创作者之一。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#about">人物档案</a></li>
+          <li><a href="#timeline">成长轨迹</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容声明</h4>
+        <ul>
+          <li>作品均为原创拍摄</li>
+          <li>页面文案由品牌内容组维护</li>
+          <li>更新日期：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 庥豆传媒 · 庥豆传媒秦可欣 品牌官方页面，保留所有权利。</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'收起':'菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');toggle.textContent='菜单';toggle.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var input=document.getElementById('searchInput');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+
+  function apply(){
+    var kw=input.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=currentFilter==='all'||card.dataset.cat===currentFilter;
+      var textOk=!kw||(card.dataset.keywords+' '+card.textContent).toLowerCase().indexOf(kw)>-1;
+      var show=catOk&&textOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.dataset.filter;
+      apply();
+    });
+  });
+  input.addEventListener('input',apply);
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var num=parseInt(btn.dataset.count,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num=num-1;
+        btn.innerHTML='♡ <span>'+num+'</span>';
+        btn.dataset.count=num;
+      }else{
+        btn.classList.add('liked');
+        num=num+1;
+        btn.innerHTML='♥ <span>'+num+'</span>';
+        btn.dataset.count=num;
+        showToast('已为《'+btn.closest('.card').querySelector('h3').textContent+'》点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏列表':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');});
+      if(!isOpen)item.classList.add('open');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toastEl.classList.remove('show');},1800);
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
